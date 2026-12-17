@@ -87,6 +87,33 @@ flowchart LR
 
 ---
 
+## Verification Evidence
+
+* **Full UVM Simulation Log:** [`reports/simulate.log`](reports/simulate.log)
+* **Auto-Generated Sign-Off Tables:** [`reports/coverage_report.txt`](reports/coverage_report.txt) | [`reports/regression_report.txt`](reports/regression_report.txt)
+
+### Functional Coverage Sign-Off (100.00% Across All 4 Covergroups)
+![UART 16550A Functional Coverage Report](assets/tcl_signoff_2_functional_coverage_report_2026-12-17.png)
+
+### Regression Pass/Fail Summary (13/13 Suites Passed, 0 Errors)
+![UART 16550A Regression Report](assets/tcl_signoff_3_regression_report_2026-12-17.png)
+
+<details>
+<summary><b>Click to view Full UVM Execution Log, Report Summary &amp; Elaborated RTL Schematic</b></summary>
+
+#### UVM 1.2 Test Execution (`TC_01`–`TC_15`)
+![UVM Test Execution Log](assets/tcl_signoff_1_uvm_report_2026-12-17.png)
+
+#### Final UVM Report Summary (`UVM_ERROR: 0`, `UVM_FATAL: 0`, `498.5 µs`)
+![UVM Report Summary](assets/tcl_signoff_4_2026-12-17.png)
+
+#### Elaborated RTL Schematic (`all_mod` — 118 Cells, 25 I/O Ports, 193 Nets)
+![UART 16550A Elaborated RTL Schematic](assets/rtl_schematic_2026-12-17.png)
+
+</details>
+
+---
+
 ## How to Run (Vivado XSim)
 
 1. Create a Vivado project and add `rtl/uart_16550a.sv` under **Design Sources**.
